@@ -1,7 +1,7 @@
 from collections import Counter
 from math import prod
 
-from src.day1 import calculate_most_common, read_file
+from day1.src.day1 import calculate_most_common, read_file
 
 
 class TestDay1:

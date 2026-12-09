@@ -1,3 +1,7 @@
 ruff.toml
 __pycache__
 input1.txt
+input.txt
+*.toml
+.python-version
+*.lock

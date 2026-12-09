@@ -23,7 +23,7 @@ def calculate_most_common(nums: list[int]):
 
 if __name__ == "__main__":
     # input_nums = read_file("day1/tests/example1.txt")
-    input_nums = read_file("day1/input1.txt")
+    input_nums = read_file("day1/example1.txt")
     ordered_keys = calculate_most_common(input_nums)
 
     final_res = prod(ordered_keys[:3])
